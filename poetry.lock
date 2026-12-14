@@ -1835,15 +1835,15 @@ test = ["defusedxml (>=0.7.1)"]
 
 [[package]]
 name = "sphinx-autodoc-typehints"
-version = "3.17.9"
+version = "3.17.10"
 description = "Render Python type hints in Sphinx autodoc documentation"
 optional = true
 python-versions = ">=3.12"
 groups = ["main"]
 markers = "extra == \"docs\""
 files = [
-    {file = "sphinx_autodoc_typehints-3.17.9-py3-none-any.whl", hash = "sha256:add1bd466f761b94e810e0ea589eecf5599bde0f3e31c54b42f178f16a44ca3a"},
-    {file = "sphinx_autodoc_typehints-3.17.9.tar.gz", hash = "sha256:4ae2b555c6393b8893ef15e0f133dceabe1878e08343ee938b13dd22075af7cb"},
+    {file = "sphinx_autodoc_typehints-3.17.10-py3-none-any.whl", hash = "sha256:dfa904d0b66587ec819ab60857f267ddb6c7d562c2a0732d65d93fc15da99a78"},
+    {file = "sphinx_autodoc_typehints-3.17.10.tar.gz", hash = "sha256:5d90182f232559e55da51375056360f6348de3c24f1c5df87737cbe9eaa8a443"},
 ]
 
 [package.dependencies]
@@ -2210,4 +2210,4 @@ docs = ["furo", "sphinx", "sphinx-autodoc-typehints", "sphinx-design"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<4.0.0"
-content-hash = "a604a8b83a81342242ca0a52c130b049b48dc2e1a7504ffdcdeb3625fe20fc55"
+content-hash = "297ab3662c41a8ce612e9267cb1fb01fdaf0d8c55aa3a333c628468d25bb007c"
